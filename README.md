@@ -44,7 +44,7 @@ pnpm preview
 
 Po nahratí videa na YouTube nastavte viditeľnosť na **Unlisted** a vložte rovnaký odkaz sem aj do Moodle. Video má mať najviac 3 minúty a ukázať hlavný scenár, problémový scenár a responzivitu.
 
-**Odkaz:** `**Odkaz:** `(https://www.youtube.com/watch?v=THog208QFNI)``
+**Odkaz:** `**Odkaz:** `https://www.youtube.com/watch?v=THog208QFNI``
 
 ## Reflexia
 
